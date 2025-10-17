@@ -98,3 +98,4 @@ pip install -r requirements.txt
 "# com.dogodon.seritex-shop-WebApp" 
 "# com.dogodon.seritex-shop-WebApp" 
 "# com.dogodon.Seritex.shop-WebApp" 
+"# com.dogodon.Seritex.shop-WebApp" 
